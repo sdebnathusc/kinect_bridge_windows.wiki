@@ -4,7 +4,11 @@
 
 2) Say, the location is `kinect_bridge_windows`
 
-3) Open CMake and set the location for Source to `kinect_bridge_windows` and Build to `kinect_bridge_windows\build`
+3) `cd kinect_bridge_windows` and then create a new folder name `build`
 
-![](https://drive.google.com/open?id=0B-KrS4_KjJB7bUFoSmxnYy1QQWc)
+4) Open CMake and set the location for Source to `kinect_bridge_windows` and Build to `kinect_bridge_windows\build`
+
+5) Next Click on `Configure`, and select `Visual Studio 14 2015` and press Finish. After that, click on `Generate` to generate the visual studio solution (.sln) file in the build folder. 
+
+6) Go to the `build` folder and click the .sln file generated to open it in Visual Studio. Build the entire solution. Set Kinect_server as the startup project by right clicking on it and selecting `Set as StartUp Project`. And then run the Kinect_server by clicking F5. This starts Kinect Server. 
  
